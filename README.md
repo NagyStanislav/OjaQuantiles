@@ -18,4 +18,4 @@ library(OjaQuantiles)
 help(package="OjaQuantiles")
 ```
 
-- Stanislav Nagy and Davy Paindaveine. (2026). Oja quantiles: affine-equivariant and tuning-free multivariate quantiles from data-determined simplices. _Under review._
+- Stanislav Nagy and Davy Paindaveine. (2026). Oja quantiles. _Under review._
